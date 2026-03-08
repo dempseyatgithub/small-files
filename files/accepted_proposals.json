@@ -1,0 +1,137 @@
+{
+  "updated": "2026-03-07T01:18:21Z",
+  "proposals": [
+    {
+	  "id": "SE-0246",
+      "accepted": "2019-11-07T00:00:00Z",
+      "status": "Accepted",
+      "title": "Generic Math(s) Functions"
+    },
+    {
+	  "id": "SE-0321",
+      "accepted": "2021-08-31T00:00:00Z",
+      "status": "Accepted",
+      "title": "Package Registry Service - Publish Endpoint"
+    },
+    {
+	  "id": "SE-0342",
+      "accepted": "2022-04-04T00:00:00Z",
+      "status": "Accepted",
+      "title": "Statically link Swift runtime libraries by default on supported platforms"
+    },
+    {
+	  "id": "SE-0419",
+      "accepted": "2024-02-27T00:00:00Z",
+      "status": "Accepted",
+      "title": "Swift Backtrace API"
+    },
+    {
+	  "id": "SE-0448",
+      "accepted": "2024-10-02T00:00:00Z",
+      "status": "Accepted",
+      "title": "Regex lookbehind assertions"
+    },
+    {
+	  "id": "SE-0454",
+      "accepted": "2025-01-23T00:00:00Z",
+      "status": "Accepted",
+      "title": "Custom Allocator for Toolchain"
+    },
+    {
+	  "id": "SE-0455",
+      "accepted": "2025-01-28T00:00:00Z",
+      "status": "Accepted",
+      "title": "SwiftPM @testable build setting"
+    },
+    {
+	  "id": "SE-0474",
+      "accepted": "2025-06-03T00:00:00Z",
+      "status": "Accepted",
+      "title": "Yielding accessors"
+    },
+    {
+	  "id": "SE-0481",
+      "accepted": "2025-05-14T00:00:00Z",
+      "status": "Accepted",
+      "title": "`weak let`"
+    },
+    {
+	  "id": "SE-0484",
+      "accepted": "2025-05-27T00:00:00Z",
+      "status": "Accepted",
+      "title": "Allow Additional Arguments to `@dynamicMemberLookup` Subscripts"
+    },
+    {
+	  "id": "SE-0489",
+      "accepted": "2025-07-29T00:00:00Z",
+      "status": "Accepted",
+      "title": "Improve `EncodingError` and `DecodingError`'s printed descriptions"
+    },
+    {
+	  "id": "SE-0491",
+      "accepted": "2025-10-08T00:00:00Z",
+      "status": "Accepted",
+      "title": "Module selectors for name disambiguation"
+    },
+    {
+	  "id": "SE-0492",
+      "accepted": "2025-10-15T00:00:00Z",
+      "status": "Accepted",
+      "title": "Section Placement Control"
+    },
+    {
+	  "id": "SE-0493",
+      "accepted": "2025-11-04T00:00:00Z",
+      "status": "Accepted",
+      "title": "Support `async` calls in `defer` bodies"
+    },
+    {
+	  "id": "SE-0496",
+      "accepted": "2025-10-23T00:00:00Z",
+      "status": "Accepted",
+      "title": "`@inline(always)` attribute"
+    },
+    {
+	  "id": "SE-0498",
+      "accepted": "2026-01-13T00:00:00Z",
+      "status": "Accepted",
+      "title": "Expose demangle function in Runtime module"
+    },
+    {
+	  "id": "SE-0499",
+      "accepted": "2025-12-17T00:00:00Z",
+      "status": "Accepted",
+      "title": "Support ~Copyable, ~Escapable in simple standard library protocols"
+    },
+    {
+	  "id": "SE-0500",
+      "accepted": "2026-01-14T00:00:00Z",
+      "status": "Accepted",
+      "title": "Improving package creation with custom templates: SwiftPM Template Initialization"
+    },
+    {
+	  "id": "SE-0502",
+      "accepted": "2026-02-04T00:00:00Z",
+      "status": "Accepted",
+      "title": "Exclude private initialized properties from memberwise initializer"
+    },
+    {
+	  "id": "SE-0504",
+      "accepted": "2026-02-10T00:00:00Z",
+      "status": "Accepted",
+      "title": "Task Cancellation Shields"
+    },
+    {
+	  "id": "SE-0506",
+      "accepted": "2026-02-11T00:00:00Z",
+      "status": "Accepted",
+      "title": "Advanced Observation Tracking"
+    },
+    {
+	  "id": "SE-0509",
+      "accepted": "2026-02-27T00:00:00Z",
+      "status": "Accepted",
+      "title": "Software Bill of Materials (SBOM) Generation for Swift Package Manager"
+    }
+  ]
+}
